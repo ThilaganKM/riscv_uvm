@@ -3,7 +3,7 @@
 > UVM-based functional verification of a custom RV32I 5-stage pipelined RISC-V processor with constrained-random instruction generation, architectural scoreboard, and functional coverage.
 
 **Tools:** QuestaSim 2019 · SystemVerilog · UVM-1.1d · GTKWave  
-**Author:** Appalla Subrahmanya Karthikeya
+**Author:** Thilagan K M
 
 ---
 
